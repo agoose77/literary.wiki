@@ -12,7 +12,7 @@ To faciliate (relative) importing of notebooks, literary provides an import hook
 ```
 This cell should *not* be exported, as it only implements the features that allow Jupyter notebooks to behave as modules.
 
-This magic executes the `literary.notebook.__main__` module, and imports the symbols available there, which includes a `patch` decorator (see the [patch decorator](#patch-decorator) section.
+This magic executes the `literary.notebook.__main__` module, and imports the symbols available there, which includes a `patch` decorator (see the [patch decorator](#patch-decorator) section).
 
 ## Patch Decorator
 
