@@ -2,4 +2,4 @@
 
 Invoking `literary` commands without any arguments will use the values in in the `tool.literary` section of a `pyproject.toml`.
 
-This does not require developers to build with a `pyproject.toml` tool, only that they have such a file in order to configure literary. Developers that do not wish to create such a file will need to provide defaults to the `literary` command-line subcommands
+This does not require developers to build with a `pyproject.toml` tool, only that they have such a file in order to configure literary. Developers that do not wish to create such a file will need to provide defaults to the `literary` subcommands
