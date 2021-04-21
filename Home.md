@@ -1,1 +1,1 @@
-Welcome to the literary wiki!
+Welcome to the Literary wiki!
