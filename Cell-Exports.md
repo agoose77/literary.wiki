@@ -1,4 +1,3 @@
-# Cell Exports
 Notebook cells are either excluded or ignored during module generation (and therefore imports) according to the tags of each cell:
 * Cells with a `export` tag are included in the generated module.
 * Cells with a `docstring` tag are added to the top of the generated module as a docstring
