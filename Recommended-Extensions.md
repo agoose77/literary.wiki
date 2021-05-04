@@ -16,4 +16,4 @@ Literary is best used with the [JupyterLab cell-toolbar extension](https://pypi.
 
 Here, all non cell-tags features have been disabled in order to minimise the visual footprint of the extension:
 
-![JupyterLab cell toolbar example](https://github.com/agoose77/literary/raw/master/assets/cell-toolbar.png)
+![JupyterLab cell toolbar example](https://github.com/agoose77/literary/blob/master/assets/cell-toolbar.png)
