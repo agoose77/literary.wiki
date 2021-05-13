@@ -1,10 +1,13 @@
 ## [Home](Home)
 
 ## Usage
-* [Configuration](Configuration)
+### Notebooks
 * [Cell Exports](Cell-Exports)
 * [Patching Classes](Patching-Classes)
-* [Packaging](Packaging)
+
+### Package Development
+* [Building](Building)
+* [Configuration](Configuration)
 
 ## About Literary
 * [Why?](Why%3F)
