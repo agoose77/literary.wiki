@@ -1,9 +1,10 @@
 ## [Home](Home)
 
 ## Usage
-### Notebooks
+### Notebook Development
 * [Cell Exports](Cell-Exports)
 * [Patching Classes](Patching-Classes)
+* [Recommended Extensions](Recommended-Extensions)
 
 ### Package Development
 * [Building](Building)
