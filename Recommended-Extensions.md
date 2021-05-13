@@ -15,12 +15,9 @@ Literary is best used with the [JupyterLab cell-toolbar extension](https://pypi.
         "export",
         "docstring"
     ],
-    "helperButtons": [
-    ],
-    "leftMenu": [
-    ],
-    "rightMenu": [
-    ]
+    "helperButtons": null,
+    "leftMenu": null,
+    "rightMenu": null
 }
 ```
 
