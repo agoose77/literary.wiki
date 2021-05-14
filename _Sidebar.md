@@ -1,6 +1,10 @@
 ## [Home](Home)
 
 ## Usage
+Literary is really two separate responsibilities:
+1. A tool to convert Jupyter Notebooks into Python scripts
+1. An IPython extension for literate programming in Jupyter Notebooks
+
 ### Notebook Development
 * [Loading the Extension](Loading-the-Extension)
 * [Cell Exports](Cell-Exports)
