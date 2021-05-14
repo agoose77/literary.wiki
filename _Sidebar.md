@@ -15,5 +15,5 @@
 
 ## About Literary
 * [Why?](Why%3F)
-* [Comparison to nbdev](Comparison-to-nbdev)
+* [Alternatives](Alternatives)
 * [Philosophy](Philosophy)
