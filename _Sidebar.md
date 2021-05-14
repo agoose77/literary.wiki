@@ -10,6 +10,9 @@
 * [Building](Building)
 * [Configuration](Configuration)
 
+## Literary Development
+* [Bootstrap](Bootstrap-Development)
+
 ## About Literary
 * [Why?](Why%3F)
 * [Philosophy](Philosophy)
