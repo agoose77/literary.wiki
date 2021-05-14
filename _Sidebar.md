@@ -2,6 +2,7 @@
 
 ## Usage
 ### Notebook Development
+* [Import Hook](Import-Hook)
 * [Cell Exports](Cell-Exports)
 * [Patching Classes](Patching-Classes)
 * [Recommended Extensions](Recommended-Extensions)
