@@ -1,17 +1,13 @@
 ## [Home](Home)
 
-## Usage
-Literary is really two separate responsibilities:
-1. A tool to convert Jupyter Notebooks into Python scripts
-1. An IPython extension for literate programming in Jupyter Notebooks
-
-### Notebook Development
+Development of Literate notebooks using the IPython extension. 
 * [Loading the Extension](Loading-the-Extension)
 * [Cell Exports](Cell-Exports)
 * [Patching Classes](Patching-Classes)
 * [Recommended Extensions](Recommended-Extensions)
 
 ### Package Development
+Building packages from a collection of Literate notebooks.
 * [Building](Building)
 * [Configuration](Configuration)
 
