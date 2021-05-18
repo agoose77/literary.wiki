@@ -15,3 +15,5 @@ Invoking `literary` commands without any arguments will use defaults given by tr
 }
 ```
 This file must be placed in the project root directory. Any other traitlets configuration can be set in this file; it is sourced whenever a command-line program or the import hook is run.
+
+The `ProjectOperator` configuration affects any command that operates on the Literary project (which is currently all of them). These commands are subclasses of `ProjectOperator`, and implement additional configuration, corresponding to additional sections in the config file; e.g. `PackageBuilder`.
