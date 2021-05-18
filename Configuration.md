@@ -3,13 +3,15 @@
 Invoking `literary` commands without any arguments will use defaults given by traitlets. These can be overridden in a custom `literary_config.[py,json]` file, e.g.
 ```json
 {
-    "LiteraryBuildApp": {
-        "source": "alpaca_classifier",
-        "package": "lib/alpaca_classifier"
+    "ProjectOperator": {
+        "packages_dir": "src"
+    },        
+    "PackageBuilder": {
+        "generated_dir": "lib"
     },
-    "LiteraryTestApp": {
-        "source": ["alpaca_classifier"]
+    "ProjectTester": {
+        "extra_sources": ["examples"]
     }
 }
 ```
-This file must be placed in the Jupyter search path, or the project root directory. Any other traitlets configuration can be set in this file; it is sourced whenever a command-line program or the import hook is run.
+This file must be placed in the project root directory. Any other traitlets configuration can be set in this file; it is sourced whenever a command-line program or the import hook is run.
