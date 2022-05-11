@@ -26,13 +26,4 @@ where = lib
 ```
 
 ## Automatic Build
-The [`literary-build`](https://github.com/agoose77/literary-build) package provides a setuptools-derived PEP 517 backend for building literary projects before an `sdist` or `bdist_wheel` build. To use this backend, the `pyproject.toml` file becomes
-```toml
-[build-system]
-requires = ["setuptools>=40.6.0", "wheel", "literary-build>=1.0.2,<1.1.0"]
-build-backend = "literary.build_meta"
-```
-and the `setuptools.cfg` should contain the sections outlined above in the [Manual Build](#Manual-Build) section.
-
-#### NB
-The `literary-build` backend has to set `JUPYTER_PATH` in order for the Jupyter data files to be found. This is only required for the pip isolated build feature, which is enabled by default. Other tools like `pyproject-build` (`build` on PyPI) create a new venv for the build environment, which behaves as expected.
+The [`literary-build-hatch`](https://github.com/agoose77/literary-build-hatch) package provides a Hatch plugin for building literary projects before a `bdist_wheel` build. This backend also supports editable installs.
