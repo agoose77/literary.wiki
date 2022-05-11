@@ -1,3 +1,6 @@
+## Automatic Build
+The [`literary-build-hatch`](https://github.com/agoose77/literary-build-hatch) package provides a Hatch plugin for building literary projects before a `bdist_wheel` build. This backend also supports editable installs.
+
 ## Manual Build
 To prevent the end user from needing `literary`, a manual `literary build` step can be performed. This will use the [configuration file](https://github.com/agoose77/literary/wiki/Configuration) to determine where to place the generated Python module. It is recommended that this be `lib/<PACKAGE_NAME>` in the root of the project.
 
@@ -24,6 +27,3 @@ package_dir =
 [options.packages.find]
 where = lib
 ```
-
-## Automatic Build
-The [`literary-build-hatch`](https://github.com/agoose77/literary-build-hatch) package provides a Hatch plugin for building literary projects before a `bdist_wheel` build. This backend also supports editable installs.
