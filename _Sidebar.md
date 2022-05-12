@@ -2,7 +2,8 @@
 
 ### Notebook Development
 Development of Literate notebooks using the IPython extension. 
-* [Loading the Extension](Loading-the-Extension)
+* [Setting up the Environment](Setting-up-the-Environment)
+* [Loading the IPython Extension](Loading-the-Extension)
 * [Cell Exports](Cell-Exports)
 * [Patching Classes](Patching-Classes)
 * [Recommended Extensions](Recommended-Extensions)
