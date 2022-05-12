@@ -1,6 +1,5 @@
-There are two main use cases for using the Literary IPython extension — development of a literate package, and importing of a literate package. When developing a package, the current working directory does not need to be on the module search path and the current package is given by `__package__`. Meanwhile, outside of a package, the reverse is true: `__package__` is not defined, and `sys.path` includes the current directory.
+When developing a package, it is useful to be able to perform relative imports with `from . import foo`, which is provided by the `__package__` module-scoped variable. Additionally, Literary provides tools like the `patch` decorator to improve the narrative flow of a notebook module. In order to make these features known to the user namespace, an IPython extension is provided:
 
-Under IPython, an extension can be loaded to provide these features:
 ```ipython
 %load_ext literary.module
 ```
