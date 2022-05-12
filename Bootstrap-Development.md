@@ -1,1 +1,1 @@
-Literary is now *bootstrapped* using a stable release. This means that Literary itself is developed using Literary :exploding_head:. This means that a naive `pip install .` isn't the best way to test the library. 
+Literary is now *bootstrapped* using a stable release. This means that Literary itself is developed using Literary :exploding_head:. Unfortunately, there is no convenient mechanism for editable installs that retains the bootstrapped Literary installation, so we need to manually set `sys.path` in order to make the notebooks available to the importer.
