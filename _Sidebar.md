@@ -1,5 +1,7 @@
 ## [Home](Home)
 
+[Quickstart tutorial](Quick-Start)
+
 ### Notebook Development
 Development of Literate notebooks using the IPython extension. 
 * [Setting up the Environment](Setting-up-the-Environment)
