@@ -1,3 +1,4 @@
+## Top-level notebooks
 1. Install `literary` with e.g. `pip`.
 2. Create an empty `literary_config.json` in your project's root directory.
 3. Create a notebook called `impl.ipynb`
@@ -30,3 +31,4 @@
    )
    ```
 10. Run the notebook!
+
